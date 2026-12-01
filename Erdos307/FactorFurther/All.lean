@@ -1,0 +1,46 @@
+import Erdos307.FactorFurther.G000
+import Erdos307.FactorFurther.G001
+import Erdos307.FactorFurther.G002
+import Erdos307.FactorNext.Families
+namespace NewFactor.Further
+set_option maxHeartbeats 0
+set_option maxRecDepth 65536
+def groups : List (List Row) := [g000,g001,g002]
+def rows := groups.flatten
+private theorem all_ok : groups.all (·.all Row.ok) = true := by
+  simp [groups,g000_ok,g001_ok,g002_ok]
+theorem row_ok {r : Row} (h : r ∈ rows) : Row.ok r = true := by
+  obtain ⟨g,hg,hr⟩ := List.mem_flatten.mp h
+  exact List.all_eq_true.mp (List.all_eq_true.mp all_ok g hg) r hr
+private theorem all_link : groups.all (·.all Row.link) = true := by
+  simp [groups,g000_link,g001_link,g002_link]
+theorem row_link {r : Row} (h : r ∈ rows) : Row.link r = true := by
+  obtain ⟨g,hg,hr⟩ := List.mem_flatten.mp h
+  exact List.all_eq_true.mp (List.all_eq_true.mp all_link g hg) r hr
+private theorem all_pin : groups.all (·.all pinnedAt) = true := by
+  simp [groups,g000_pin,g001_pin,g002_pin]
+theorem row_pin {r : Row} (h : r ∈ rows) : pinnedAt r = true := by
+  obtain ⟨g,hg,hr⟩ := List.mem_flatten.mp h
+  exact List.all_eq_true.mp (List.all_eq_true.mp all_pin g hg) r hr
+theorem count : rows.length = 34 := by decide
+theorem survivors {r : Row} (h : r ∈ rows) : r.pool ∈ Erdos307.survivorPools :=
+  pinned_of_check (row_pin h)
+
+theorem distinct_pools : (rows.map Row.pool).Nodup := by
+  apply List.Nodup.of_map code
+  apply List.Pairwise.nodup (r := (· < ·))
+  apply List.isChain_iff_pairwise.mp
+  decide
+
+theorem distinct_ids : (rows.map Row.id).Nodup := by
+  apply List.Pairwise.nodup (r := (· < ·))
+  apply List.isChain_iff_pairwise.mp
+  decide
+
+theorem disjoint_ids {r : Row} (h : r ∈ rows) : r.id ∉ NewFactor.rows.map Row.id := by
+  have hd : rows.all (fun u => !(NewFactor.rows.map Row.id).contains u.id) = true := by decide
+  simpa using List.all_eq_true.mp hd r h
+
+theorem no_square {r : Row} (h : r ∈ rows) (q x : Int) : x^2 ≠ (r.coeff:Int)*q+r.d :=
+  no_int_root (row_ok h) q x
+end NewFactor.Further

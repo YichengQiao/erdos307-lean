@@ -1,0 +1,53 @@
+{
+  "base_source_archive_sha256": "29e383f07fbfeab9ed70dfb502aa7273ecc32f1f0bd99d04f6fee8b112ca661a",
+  "cold_evidence_archive_sha256": "3b162316d33d82ec2fc9ba9cbe5a25dcf667354aeac6c73d5f75ffc9c7b7c666",
+  "supplement_archive_sha256": "946ab329e12e83be6b537ef3efbea4cb140f7bda74f0b4c36499ff1c5cf4047a",
+  "completed_utc": "2026-11-30T17:22:11.679121+00:00",
+  "lean_toolchain": "leanprover/lean4:v4.30.0",
+  "mathlib_revision": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "module_count_including_root": 5958,
+  "inherited_cold_modules": 1434,
+  "independent_final_compiler_successes": 4524,
+  "all_3698_supports_replayed": true,
+  "remaining_supports": 0,
+  "commands": {
+    "lake build": {
+      "exit": 0,
+      "sha256": "911bb2d0586c8b07f6808408c5fdfcc2f7718dea974e9db1a904678ae2445e2c",
+      "elapsed": "0:11.69",
+      "max_rss_kib": 8075912
+    },
+    "lake env lean Audit.lean": {
+      "exit": 0,
+      "sha256": "3c443b11b2efe11196a539eab83f4cd0e434259ce436c6482c07b1918789aaec",
+      "elapsed": "0:05.40",
+      "max_rss_kib": 8075504
+    },
+    "independent original-equation typecheck": {
+      "exit": 0,
+      "sha256": "c90e153a03367f4da27e8d863d297fb217ba533f95b71204e2049291170a949e",
+      "elapsed": "0:05.25",
+      "max_rss_kib": 8059652
+    },
+    "python3 replay.py": {
+      "exit": 0,
+      "sha256": "2eba6a551f8654c18466fb75866089b51ad8f834b48c421f203276315989de47",
+      "elapsed": "0:06.49",
+      "max_rss_kib": 8095112
+    },
+    "published-package recheck": {
+      "exit": 0,
+      "sha256": "1fdaf3d837cf7ef2d72bb272aa15b54829f1dc58169bfa4871b88f16d2e137bc"
+    }
+  },
+  "supplemental_sides": {
+    "Erdos307/Side61.lean": {
+      "source_sha256": "21975fc5942fd9e26d6bb879d4bdc35bb350efe2c518923d60ad4aa74f42f7af",
+      "object_sha256": "a60f51b5324964d8bec1b7ea8b8472158f47fd972d1a4d495cfb841d05a25556"
+    },
+    "Erdos307/ThreeSide.lean": {
+      "source_sha256": "550e0076a0b3bdacc43c1ca13b4281dfe6f7fbfbd1e53d5626685155c3389167",
+      "object_sha256": "8b5d54113d31fcbaf109466524a0487dea1c1d34930ed38522909cfbf823d180"
+    }
+  }
+}
