@@ -1,0 +1,91 @@
+import Erdos307.TailAudit.ECSets.G000
+import Erdos307.TailAudit.ECSets.G001
+import Erdos307.TailAudit.ECSets.G002
+import Erdos307.TailAudit.ECSets.G003
+import Erdos307.TailAudit.ECSets.G004
+import Erdos307.TailAudit.ECSets.G005
+import Erdos307.TailAudit.ECSets.G006
+import Erdos307.TailAudit.ECSets.G007
+import Erdos307.TailAudit.ECSets.G008
+import Erdos307.TailAudit.ECSets.G009
+import Erdos307.TailAudit.ECSets.G010
+import Erdos307.TailAudit.ECSets.G011
+import Erdos307.TailAudit.ECSets.G012
+import Erdos307.TailAudit.ECSets.G013
+import Erdos307.TailAudit.ECSets.G014
+import Erdos307.TailAudit.ECSets.G015
+import Erdos307.TailAudit.ECSets.G016
+import Erdos307.TailAudit.ECSets.G017
+import Erdos307.TailAudit.ECSets.G018
+import Erdos307.TailAudit.ECSets.G019
+import Erdos307.TailAudit.ECSets.G020
+import Erdos307.TailAudit.ECSets.G021
+import Erdos307.TailAudit.ECSets.G022
+import Erdos307.TailAudit.ECSets.G023
+import Erdos307.TailAudit.ECSets.G024
+import Erdos307.TailAudit.ECSets.G025
+import Erdos307.TailAudit.ECSets.G026
+import Erdos307.TailAudit.ECSets.G027
+import Erdos307.TailAudit.ECSets.G028
+import Erdos307.TailAudit.ECSets.G029
+import Erdos307.TailAudit.ECSets.G030
+import Erdos307.TailAudit.ECSets.G031
+import Erdos307.TailAudit.ECSets.G032
+import Erdos307.TailAudit.ECSets.G033
+import Erdos307.TailAudit.ECSets.G034
+import Erdos307.TailAudit.ECSets.G035
+import Erdos307.TailAudit.ECSets.G036
+import Erdos307.TailAudit.ECSets.G037
+import Erdos307.TailAudit.ECSets.G038
+import Erdos307.TailAudit.ECSets.G039
+import Erdos307.TailAudit.ECSets.G040
+import Erdos307.TailAudit.ECSets.G041
+import Erdos307.TailAudit.ECSets.G042
+import Erdos307.TailAudit.ECSets.G043
+import Erdos307.TailAudit.ECSets.G044
+import Erdos307.TailAudit.ECSets.G045
+import Erdos307.TailAudit.ECSets.G046
+import Erdos307.TailAudit.ECSets.G047
+import Erdos307.TailAudit.ECSets.G048
+import Erdos307.TailAudit.ECSets.G049
+import Erdos307.TailAudit.ECSets.G050
+import Erdos307.TailAudit.ECSets.G051
+import Erdos307.TailAudit.ECSets.G052
+import Erdos307.TailAudit.ECSets.G053
+import Erdos307.TailAudit.ECSets.G054
+import Erdos307.TailAudit.ECSets.G055
+import Erdos307.TailAudit.ECSets.G056
+import Erdos307.TailAudit.ECSets.G057
+import Erdos307.TailAudit.ECSets.G058
+import Erdos307.TailAudit.ECSets.G059
+import Erdos307.TailAudit.ECSets.G060
+import Erdos307.TailAudit.ECSets.G061
+import Erdos307.TailAudit.ECSets.G062
+import Erdos307.TailAudit.ECSets.G063
+import Erdos307.TailAudit.ECSets.G064
+import Erdos307.TailAudit.ECSets.G065
+import Erdos307.TailAudit.ECSets.G066
+import Erdos307.TailAudit.ECSets.G067
+import Erdos307.TailAudit.ECSets.G068
+import Erdos307.TailAudit.ECSets.G069
+import Erdos307.TailAudit.ECSets.G070
+import Erdos307.TailAudit.ECSets.G071
+import Erdos307.TailAudit.ECSets.G072
+import Erdos307.TailAudit.ECSets.G073
+import Erdos307.TailAudit.ECSets.G074
+import Erdos307.TailAudit.ECSets.G075
+import Erdos307.TailAudit.ECSets.G076
+import Erdos307.TailAudit.ECSets.G077
+import Erdos307.TailAudit.ECSets.G078
+import Erdos307.TailAudit.ECSets.G079
+import Erdos307.TailAudit.ECSets.G080
+
+namespace TailCertificate.ECFamilies
+set_option maxHeartbeats 0
+set_option maxRecDepth 131072
+set_option exponentiation.threshold 2048
+
+def all1293 : List Group := [g000,g001,g002,g003,g004,g005,g006,g007,g008,g009,g010,g011,g012,g013,g014,g015,g016,g017,g018,g019,g020,g021,g022,g023,g024,g025,g026,g027,g028,g029,g030,g031,g032,g033,g034,g035,g036,g037,g038,g039,g040,g041,g042,g043,g044,g045,g046,g047,g048,g049,g050,g051,g052,g053,g054,g055,g056,g057,g058,g059,g060,g061,g062,g063,g064,g065,g066,g067,g068,g069,g070,g071,g072,g073,g074,g075,g076,g077,g078,g079,g080]
+theorem all1293_count : (pools all1293).length = 1293 := by decide
+
+end TailCertificate.ECFamilies
