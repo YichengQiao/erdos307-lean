@@ -1,0 +1,8 @@
+Nine; third prime 5 records 67 finite 13928814 two large 38666
+Nine; third prime 7 records 85 finite 535711592 two large 5242449
+Nine; third prime 11 records 61 finite 219878096 two large 1924028
+Nine; third prime 13 records 54 finite 113983494 two large 954211
+Nine; third prime 17 records 1 finite 32091469 two large 229682
+Twelve; sixth prime 17 records 270 totals [165771592, 314015, 319160378, 143867, 6468264]
+Twelve; sixth prime 19 records 148 totals [75186162, 123676, 92858657, 54746, 2484095]
+total 24 304348037 505571 438631129 219891 9923571

@@ -1,0 +1,17 @@
+42 distinct inputs; prime markers unique; all 143 input primes certified; 29 empty product progressions.
+row 22 complete lifted divisor classes 25000 no divisors
+row 41 complete lifted divisor classes 4 no divisors
+row 19 complete 285120 admissible wheel classes, no divisors
+row 9 complete bands 22 no divisors
+row 12 complete bands 9 no divisors
+row 27 complete bands 62 no divisors
+row 34 complete bands 7 no divisors
+row 2 class 0 bands 47 SHA256 b4b8fdba13bbffe9b5be74316b81193b53d6304e407e8a0bd7bee3abc4f60d1d
+row 2 class 1 bands 47 SHA256 815750bf55ee45c8753b45715aaa2e3df952ee7bf4a20999e29d1694d1d726c7
+row 2 normalized known prime 239548949 classes 2 total bands 94 polynomials, Horner shifts, integral roots checked [163, 2356, 0] divisors 0
+row 38 class 0 bands 72 SHA256 dd1aa64c931ca3d55ebbde64624d2fc6a80d4c206bdab4967b75ed3e8b1fe4a2
+row 38 class 1 bands 54 SHA256 e28a0b0bf4840cfd47ea3b3ada89d0b4ea7cef9cfe3a28a14ecd3c1361368cb5
+row 38 normalized known prime 52520489273419429400989 classes 2 total bands 126 polynomials, Horner shifts, integral roots checked [207, 4608, 0] divisors 0
+38 of 42 fixed input cores excluded at all heights. Open zero-based rows: [6, 16, 23, 31]
+Elapsed seconds: 85.15
+exit 0

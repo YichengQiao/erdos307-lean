@@ -1,0 +1,8 @@
+10 130095364057749393 both integral False both large True
+10 175198710938902857 both integral False both large True
+10 216020267596679513 both integral False both large False
+10 487965600753530217 both integral False both large False
+9 112635171719950225 both integral False both large True
+8 432865080265394777 both integral False both large False
+8 493386602282631497 both integral False both large False
+PASS: seven exact rational frames and all 8993 band totals in all three shells.

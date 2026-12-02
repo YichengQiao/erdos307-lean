@@ -1,0 +1,8 @@
+q>=17 product strictly below 2249/2295 using two distinct odd new primes
+base size 103
+U {'nonintegral': 417, 'q present': 103} integer single-block tails []
+V {'nonintegral': 417, 'q present': 103} integer single-block tails []
+base size 105
+U {'nonintegral': 320, 'q present': 210} integer single-block tails []
+V {'nonintegral': 320, 'q present': 210} integer single-block tails []
+biased branch: U mass must exceed 1 for m>1, while all these U masses remain below 14/15

@@ -1,0 +1,13 @@
+name = "Erdos307"
+defaultTargets = ["Next61Opp"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.30.0"
+
+[[lean_lib]]
+name = "Erdos307"
+
+[[lean_lib]]
+name = "Next61Opp"

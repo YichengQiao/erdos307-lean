@@ -1,0 +1,7 @@
+empty directory Python -I -B replay; source sha256 13e3f137155bafb64fef459ada39d109cf520ff829da6f8bdcbaa2cc95e70156
+entire stdout matched archive bytes, sha256 6787702fa05aa55da93a1ee7abae559af2a797618fe112369cbe247ec723a803
+U 4093 cores 3825 empty intervals 0 fresh r 27395 max safe r inclusive 439
+U M2203 cores 3825 empty intervals 0 fresh r 26994 max safe r inclusive 417
+V 4093 cores 26565 empty intervals 234 fresh r 581291 max safe r inclusive 74850
+V M2203 cores 26565 empty intervals 196 fresh r 612996 max safe r inclusive 434094
+total 60780 1248676 430 no deferred interval or integral s

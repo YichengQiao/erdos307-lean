@@ -4,6 +4,14 @@ Let $P,Q$ be finite sets of primes. If the product of their two reciprocal
 sums is one, then $P\cup Q$ contains **at least 61 distinct primes**.
 The existence of such a pair at any cardinality remains open.
 
+**December 3, 2026.** A new Lean theorem gives an exact two-block test for
+a three-prime side. A separate theorem excludes the first 59 primes with
+any two larger primes. For the core formed by replacing 277 with 283,
+either fresh prime at most 1500 must be 1087 or 1471. The accompanying
+four-page paper by Yicheng Qiao gives the proofs and the construction.
+[Research update, code and replay instructions](research/2026-12/README.md) ·
+[Paper (PDF)](research/2026-12/paper/paper.pdf) · [LaTeX](research/2026-12/paper/paper.tex)
+
 The main Lean theorem applies to arbitrary finite sets of primes, with no
 upper bound on the primes and no assumed disjointness. The formal proof
 certifies the exclusion of the remaining 60-prime supports in Vico

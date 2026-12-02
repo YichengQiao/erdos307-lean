@@ -1,0 +1,4 @@
+core 8 all fixed-2 assignments 128 matching masks 5 direct frame counts [5, 5, 0, 0]
+core 13 all fixed-2 assignments 4096 matching masks 99 direct frame counts [99, 99, 0, 0]
+core 18 all fixed-2 assignments 131072 matching masks 3123 direct frame counts [3123, 3123, 207, 0]
+independent positive window checks 72 binary comparisons 6

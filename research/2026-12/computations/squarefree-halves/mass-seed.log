@@ -1,0 +1,3 @@
+group sizes [103, 105] prime count including 2,3 210 max marked prime 26820841
+two masses [0.5999999999999894, 0.5999999999976579] total fixed mass 2.033333333330981 both below target True
+digits parameter,period,y 1107 1109 2215 all fixed p: v_p(W)=1, W/p == D(P) mod p True

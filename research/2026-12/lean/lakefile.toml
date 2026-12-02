@@ -1,0 +1,16 @@
+name = "Erdos307"
+defaultTargets = ["Frame5"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.30.0"
+
+[[lean_lib]]
+name = "Erdos307"
+
+[[lean_lib]]
+name = "Next61Opp"
+
+[[lean_lib]]
+name = "Frame5"

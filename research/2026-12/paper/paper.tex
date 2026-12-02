@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\PP}{\mathbb P}
+\title{A two-block criterion for a three-prime side in Erd\H{o}s problem 307}
+\author{Yicheng Qiao\\ \small Independent researcher}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a three-prime set of the form $\{2,q,(q+2)m^2-2\}$ we characterize the
+reciprocal-sum equation by two possible pairs of integer equalities. This
+gives a test in each factor block before the remaining factors are known.
+When each ordered block lacks one prime, there are at most four
+possible values of the left prime $q$.
+Separately, for a specified 59-prime core, a Lean certificate restricts each
+additional prime up to 1500 to two values. The existence question remains open.
+\end{abstract}
+\section{Choosing one side determines its possible partner}
+For a finite set $S$ of primes put $D(S)=\prod_{p\in S}p$,
+$N(S)=\sum_{p\in S}D(S)/p$ and write $\sigma(S)=N(S)/D(S)$.
+For squarefree $D(S)$, $N(S)$ is its arithmetic derivative
+in the sense of Ufnarovski and \AA hlander \cite{ua}.
+Reduction modulo $p\in S$ gives $N(S)\equiv D(S)/p\not\equiv0\pmod p$.
+Consequently $\sigma(P)\sigma(Q)=1$ forces
+$N(P)=D(Q)$ and $N(Q)=D(P)$ by uniqueness of reduced fractions.
+These two integer equalities also suffice. Thus $N(P)$ must be squarefree,
+and its prime divisors specify the entire set $Q$.
+
+\begin{theorem}
+Let $q$ be an odd prime and $m$ a positive odd integer. Assume that
+$y=(q+2)m^2-2$ is a prime distinct from $2,q$. Put
+\[
+ P=\{2,q,y\},\qquad U=(q+2)m-2,\qquad V=(q+2)m+2 .
+\]
+If either block $U,V$ has a repeated prime factor, $P$ has no partner.
+Otherwise let $A,B$ consist of the prime factors of $U,V$, respectively.
+Then $Q=A\cup B$ is the unique candidate. It solves the original equation
+if and only if $(a,b)=(N(A),N(B))$ is one of
+\begin{align}
+ (a,b)&=\big(q(m-1),q(m+1)\big), \label{eq:reg}\\
+ (a,b)&=\big((2q+2)m-q-2,q-2-2m\big). \label{eq:alt}
+\end{align}
+\end{theorem}
+\begin{proof}
+Since $U,V$ are odd and $V-U=4$, they are coprime.
+Direct multiplication gives $UV=(q+2)y+2q=N(P)$. For squarefree blocks,
+$N(A\cup B)=aV+bU$. It remains to solve $aV+bU=2qy$ for nonnegative
+integers $a,b$.
+\newpage
+Put $M=(q+2)a+q^2$, $T=(q+2)b-q^2$. Since $V-U=4$,
+\[
+ MV+TU=2qUV .
+\]
+Coprimality gives $M=kU$ and $T=(2q-k)V$ for an integer $k$.
+Positivity gives $k>0$. From $V>q$ and $b\ge0$ we obtain
+$T\ge-q^2>-qV$, hence $k<3q$. Reducing $kU=M$ modulo $q+2$ gives
+$-2k\equiv q^2\equiv4\pmod{q+2}$. As $q+2$ is odd,
+$k\equiv q\pmod{q+2}$. The only possibilities in $0<k<3q$ are
+$q$ and $2q+2$. Substituting yields \eqref{eq:reg} and \eqref{eq:alt}.
+Conversely, either displayed pair satisfies $aV+bU=2qy$ by expansion.
+\end{proof}
+
+\paragraph{Using a partial factorization.}
+For example, in \eqref{eq:reg} the exact target for the $U$ block is
+$N(A)/U=q(m-1)/U$. Suppose a squarefree divisor $d$ of $U$ is known and
+has prime set $A_0$. If $\sigma(A_0)$ already exceeds the target, this
+branch fails. If the outstanding gap is $\delta>0$, every remaining prime
+must be at least $1/\delta$. The corresponding bounds from the other
+block can be tested independently. Passing the inequalities does not
+establish either integer equality. As a small arithmetic control, $q=3$,
+$m=3$ gives $(U,V,y)=(13,17,43)$ and the first target $(6,12)$.
+The actual pair of numerators is $(1,1)$.
+
+\section{Completing two fixed blocks}
+Fix disjoint prime sets with products $d,e$ and numerators $a,b$.
+Seek completions by one new prime $x$ on the first block and $z$
+on the second, with $U=dx$ and $V=ez$. For this fixed order there are
+at most four possible values of $q$, with no bound on $q,m,x,z$.
+
+The completed numerators are $ax+d,bz+e$. Substitution
+in \eqref{eq:reg} or \eqref{eq:alt} gives $mL_1=T_1$ and $mL_2=T_2$.
+\begin{center}
+\begin{tabular}{lll}
+\toprule & \eqref{eq:reg} & \eqref{eq:alt}\\
+\midrule
+$T_1$ & $dq+d^2-2a$ & $dq+d^2+2d-2a$\\
+$L_1$ & $q(d-a)-2a$ & $q(2d-a)+2(d-a)$\\
+$T_2$ & $-eq+e^2+2b$ & $-eq+e^2+2e+2b$\\
+$L_2$ & $q(e-b)-2b$ & $-bq-2(e+b)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\newpage
+In both branches $T_1L_2-T_2L_1=0$ is a quadratic in $q$.
+Its leading coefficient is $2de-db-ea$. Were this zero, the reciprocal
+sum of the union of the prescribed primes would equal $2$. For a nonempty
+union its reduced denominator $de$ exceeds one. The empty union has sum
+zero. Thus each quadratic has at most two roots. This reasoning also
+covers zeros of either $L_i$. Candidate roots must be checked in the
+original integer equations.
+
+For a reproducible test we took a disjoint pair of 103 and 105 prescribed
+primes. Deleting at most one element in each block gives
+$104\cdot106=11\,024$ pairs. In both orders and both branches all
+$44\,096$ discriminants were positive nonsquares. This excludes
+one-prime completions for these cases at every height.
+A separate partial construction with $q=3$ uses all 208 prescribed primes
+and a 2221-digit prime $y$ with a checked ECPP certificate. The remaining
+cofactors have 836 and 832 digits. Their full factorizations are open,
+so that construction has no verified partner yet.
+
+\section{An independent restriction for a fixed union}
+Put $F=\{p\in\PP:p\le271\}\cup\{283\}$.
+\begin{theorem}
+Suppose finite prime sets $P,Q$ solve the original equation and
+$P\cup Q=F\cup\{u,v\}$, where $u,v$ are distinct and outside $F$.
+If $u\le1500$, then $u\in\{1087,1471\}$. In particular
+$\min(u,v)\ge1087$.
+\end{theorem}
+Here the second prime $v$ has no imposed height bound. The same assertion
+holds with the primes interchanged. Both remaining values are necessary
+alternatives and their realizability is open.
+
+\paragraph{Certificates.}
+Set $d=D(F)$, $k=N(F)+2d$. For $F\cup\{u\}$ write
+$H=ku+d$, $K=(k-4d)u+d$, and $e=du$. The imported tail lemma implies
+that $x^2=Hv+e$ and $z^2=Kv+e$, with $x=D(P)+D(Q)<H$ and
+$z=|D(P)-D(Q)|$. To see why the bound is uniform, let $S=F\cup\{u\}$.
+The side avoiding $v$ lies in $S$. Its numerator is the denominator of
+the other side, hence $v\le N(S)$. Thus $x^2\le HN(S)+e<H^2$.
+This bounds the square roots searched by the finite sieve for every
+admissible $v$. The imported congruence
+condition makes each tail $3$ modulo $4$. There are 90 fresh primes
+of this class through 1500. A negative Jacobi symbol for a divisor of
+one coefficient excludes 76 rows. A finite divisor and residue
+certificate excludes twelve further rows. The certificate lemmas quantify
+over every natural $v$. In particular this finite list of $u$ places no
+upper bound on the other tail.
+\newpage
+The twelve rows checked by the finite sieve are
+\[
+311,\ 487,\ 587,\ 607,\ 631,\ 719,\ 727,\ 859,\ 1223,\ 1307,\ 1451,\ 1487 .
+\]
+The two lists and the finite coverage check are separate Lean declarations.
+Earlier independent computations in the project had excluded both tails
+through 1000, including 311 and 379. The new table extends the range
+through 1500 and formalizes those earlier small exclusions.
+
+\paragraph{A complementary upper bound by external enumeration.}
+Earlier enumeration of same-side placements excluded them for this core.
+For opposite-side placements, orient $F=R\sqcup T$ by the prime 2, and put
+$a=D(R)$, $b=D(T)$, $c=N(R)$, $s=N(T)$. The two missing denominators
+on the respective sides are forced to be
+\[
+ (b^2+as)/(ab-cs),\qquad (a^2+bc)/(ab-cs).
+\]
+These formulas follow by solving the two crossed numerator equations.
+A previous exact enumeration gave $\min(u,v)<10^{11}$. The new runs cover
+the three half-open decimal shells from $10^8$ to $10^{11}$.
+If both tails are at least $L$, writing $h=\sigma(F)$ and $r=\sigma(R)$
+gives $0<1-r(h-r)\le h/L+1/L^2$. Outward-rounded subset-sum windows
+therefore cover all relevant partitions. A necessary mod-$8$ condition
+and the residues of the forced quotients modulo $2^{64}$ precede exact
+integer checks. The smaller quotient in each shell is below $2^{64}$,
+so its residue must lie in that shell. These computations give
+$\min(u,v)<10^8$ for this particular core. The accompanying programs
+replay the integer checks. The upper endpoint is external to the
+Lean theorem.
+
+\subsection*{Formal verification}
+In Lean 4.30.0, \texttt{prime\_tables\_iff} belongs to the namespace
+\texttt{Erdos307.DoubleHalf}. The fixed-core theorems
+\texttt{small\_end} and \texttt{both\_above} belong to
+\texttt{Erdos307.Next61.FrameFive}.
+It includes the imported tail lemmas and their upstream license.
+The baseline cardinality bound and upstream arithmetic are described
+in the cited repositories. This work yields neither a pair of prime
+tables satisfying the equation nor a general exclusion of 61 primes.
+
+\paragraph{Acknowledgment.}
+The author used OpenAI Codex agents for algebraic exploration, search,
+formalization and checking.
+
+\begin{thebibliography}{9}
+\bibitem{ua} V. Ufnarovski and B. \AA hlander,
+\href{https://cs.uwaterloo.ca/journals/JIS/VOL6/Ufnarovski/ufnarovski.html}
+{How to differentiate a number}, \emph{Journal of Integer Sequences}
+\textbf{6} (2003), Article 03.3.4.
+\bibitem{bonfioli} V. Bonfioli, \emph{On the equation $n''=n$ and a problem
+of Erd\H{o}s and Barbeau on products of prime-reciprocal sums},
+\href{https://github.com/ElVec1o/erdos307/tree/36c3b7979a77e003fcf47016e41f2f7133495415}{Lean development, revision 36c3b797}.
+\bibitem{qiao} Y. Qiao, \emph{A Lean proof of the 61-prime lower bound
+for Erd\H{o}s problem 307},
+\href{https://github.com/YichengQiao/erdos307-lean/tree/1e734662c7e994e0fef252bfff1170dadb6e32c5}{project baseline, revision 1e734662}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,4 @@
+permitted subset odd-prime sums mod 8: 3 7 shell 1000000000..10000000000 (right open)
+word_mask 112635171719950225 12769855939827019523 3968078387
+bands 8993 mod8 3272202270 word 1 positive 1 large 1 integral 0
+

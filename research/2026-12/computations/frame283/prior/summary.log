@@ -1,0 +1,4 @@
+pivot pairs 1711 of 1711 represented orientations 576460752303423428
+two-anchor matches 112828269 all-modulus matches 0
+final tests including empty and all singleton orientations {'nonsquare or nonintegral root': 2, 'nonintegral sum': 58}
+full directed-mask coverage 576460752303423488

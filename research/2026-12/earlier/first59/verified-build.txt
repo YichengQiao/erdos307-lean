@@ -1,0 +1,43 @@
+Erdos307.Certificate
+0:02.21 elapsed, 3414584 KiB maximum resident
+Erdos307.JacobiAlg
+0:02.58 elapsed, 3429404 KiB maximum resident
+Erdos307.Rigidity
+0:04.07 elapsed, 6702176 KiB maximum resident
+Erdos307.Barrier
+0:04.95 elapsed, 6701532 KiB maximum resident
+Erdos307.Capstone
+0:06.58 elapsed, 6708244 KiB maximum resident
+Erdos307.Extremal
+0:06.13 elapsed, 6705140 KiB maximum resident
+Erdos307.Numeral
+3:10.33 elapsed, 7320576 KiB maximum resident
+Erdos307.Closed
+0:06.54 elapsed, 6715188 KiB maximum resident
+Erdos307.NonSquare
+0:02.60 elapsed, 3584088 KiB maximum resident
+Erdos307.Sixty
+3:42.94 elapsed, 13275464 KiB maximum resident
+Erdos307.Frame
+0:07.71 elapsed, 6702928 KiB maximum resident
+Erdos307.RhoBarrier
+0:07.08 elapsed, 6705576 KiB maximum resident
+Erdos307.Pythagorean
+0:05.88 elapsed, 6710484 KiB maximum resident
+Erdos307.Injective
+0:04.56 elapsed, 6691748 KiB maximum resident
+Erdos307.PairForm
+0:06.70 elapsed, 6724312 KiB maximum resident
+Erdos307.Lvl60Factor
+0:12.71 elapsed, 6729080 KiB maximum resident
+Next61Opp.Symbol
+'Erdos307.Next61.Opposite.square_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.Next61.Opposite.no_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+0:12.96 elapsed, 6729664 KiB maximum resident
+Next61Opp.TwoTail
+'Erdos307.Next61.TwoTail.norm_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.Next61.TwoTail.original_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+0:12.22 elapsed, 6725576 KiB maximum resident
+Next61Opp.First59
+'Erdos307.Next61.TwoTail.first59_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+0:34.27 elapsed, 7282348 KiB maximum resident

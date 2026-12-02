@@ -1,0 +1,14 @@
+Prior cold project <project> fresh single-file check <review>/RegionReview.lean
+Region source bytes 13026 SHA256 bd060e11d427a29d7bcf1ea6bf834dd0c934054cbafc864c4394b81a91efad42 public statement texts both match archived input.
+Erdos307.Next61.FrameFive.small_end {P Q : Finset ℕ} {u v : ℕ} (hP : ∀ p ∈ P, Nat.Prime p) (hQ : ∀ p ∈ Q, Nat.Prime p)
+  (h : (∑ p ∈ P, (↑p)⁻¹) * ∑ q ∈ Q, (↑q)⁻¹ = 1) (hu : P ∪ Q = Erdos307.Next61.Scenario283.seed ∪ {u} ∪ {v})
+  (hur : u ∉ Erdos307.Next61.Scenario283.seed) (hvr : v ∉ Erdos307.Next61.Scenario283.seed) (hne : u ≠ v)
+  (hsmall : u ≤ 1500) : u ∈ Erdos307.Next61.FrameFive.pending
+'Erdos307.Next61.FrameFive.small_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos307.Next61.FrameFive.both_above {P Q : Finset ℕ} {u v : ℕ} (hP : ∀ p ∈ P, Nat.Prime p) (hQ : ∀ p ∈ Q, Nat.Prime p)
+  (h : (∑ p ∈ P, (↑p)⁻¹) * ∑ q ∈ Q, (↑q)⁻¹ = 1) (hu : P ∪ Q = Erdos307.Next61.Scenario283.seed ∪ {u} ∪ {v})
+  (hur : u ∉ Erdos307.Next61.Scenario283.seed) (hvr : v ∉ Erdos307.Next61.Scenario283.seed) (hne : u ≠ v) :
+  1086 < u ∧ 1086 < v
+'Erdos307.Next61.FrameFive.both_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=44.77 peak_kib=8132412
+exit 0

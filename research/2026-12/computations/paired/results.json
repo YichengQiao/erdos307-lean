@@ -1,0 +1,27 @@
+{
+  "source": "aab024c7e389fb1a58d73f1e78ade48906f8d6618a8e9fc77639f1dd2855c536",
+  "cases": {
+    "designated/regular": {
+      "pairs": 11024,
+      "nonsquare": 11024,
+      "integer q roots": 0
+    },
+    "designated/biased": {
+      "pairs": 11024,
+      "nonsquare": 11024,
+      "integer q roots": 0
+    },
+    "swapped/regular": {
+      "pairs": 11024,
+      "nonsquare": 11024,
+      "integer q roots": 0
+    },
+    "swapped/biased": {
+      "pairs": 11024,
+      "nonsquare": 11024,
+      "integer q roots": 0
+    }
+  },
+  "root_stream": "09843ef646fd40110fcb2efa4cbe5f635da8c320daa2d9b1841f5ed3053548a8",
+  "candidate_rows": []
+}

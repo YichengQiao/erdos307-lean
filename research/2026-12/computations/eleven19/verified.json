@@ -1,0 +1,40 @@
+{
+  "finite": {
+    "rows": 13437504,
+    "shards": 3281,
+    "counts": [
+      1836517324,
+      1156338936,
+      67201588,
+      611576683,
+      959736,
+      440381
+    ],
+    "anchor_rows": 440381,
+    "anchor_counts": [
+      117486669,
+      19590581,
+      0
+    ],
+    "unresolved": 0,
+    "stream_sha256": "b4f421ad43a510ab8d82cb5dcd50f9fb142308560279a36d1de888e5c902128f"
+  },
+  "high": {
+    "rows": 3285882,
+    "shards": 803,
+    "counts": [
+      225306124,
+      2380903804,
+      0,
+      0
+    ],
+    "anchor_rows": 0,
+    "anchor_counts": [
+      0,
+      0,
+      0
+    ],
+    "unresolved": 0,
+    "stream_sha256": "edde372358edf70d9e2fe95e178909ee1973b4ec0e62152feaf8545d09d8fbb5"
+  }
+}

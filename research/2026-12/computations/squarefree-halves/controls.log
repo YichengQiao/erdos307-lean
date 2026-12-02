@@ -1,0 +1,3 @@
+raw positive-semidefinite lattice enumeration 1936 instances 2868 coefficient solns [1936, 932]
+two all-positive integer numerator controls {0: {'q': 3, 'm': 3, 'U': 13, 'V': 17, 'Y': 43, 'NU': 6, 'NV': 12}, 1: {'q': 11, 'm': 3, 'U': 37, 'V': 41, 'Y': 115, 'NU': 59, 'NV': 3}}
+planted one-cofactor resultant controls {1: [3, 5, 9, 3, 3, 2, 26], 0: [3, 13, 21, 5, 3, 19, 3553]}

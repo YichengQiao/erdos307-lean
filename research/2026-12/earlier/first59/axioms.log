@@ -1,0 +1,1 @@
+'Erdos307.Next61.TwoTail.first59_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]

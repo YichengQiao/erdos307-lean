@@ -1,0 +1,14 @@
+cross-checked integer systems 2156 planted coefficient positives [(-9, 21), (9, 21)]
+three-tail upper bound for every mark and both companion primes 9 247486535156556053817692492108930510439
+U 4093 {'universe': 3825, 'exhaustive': 3825, 'tested_r': 27395} ordered interval digest ead5500ced5febcbdd7fbe0b7b5d0ae1b60573d9b9274d41be5d4650f0545d71
+first deferred [] complete half hits []
+U M2203 {'universe': 3825, 'exhaustive': 3825, 'tested_r': 26994} ordered interval digest 79107d824214a5ac698d64fcc8b0d258fd415a172a49f5445b49effbc1999744
+first deferred [] complete half hits []
+three-tail upper bound for every mark and both companion primes -9 10180463992003997153452947466507180247897432744989854
+V 4093 {'universe': 26565, 'impossible_interval': 234, 'exhaustive': 26331, 'tested_r': 581291} ordered interval digest 9def9abe5d93429b13299ce0a57f2c55b635b80775089ba41a4cfcf3b86997eb
+first deferred [] complete half hits []
+V M2203 {'universe': 26565, 'impossible_interval': 196, 'exhaustive': 26369, 'tested_r': 612996} ordered interval digest 5da50bacc9aa30df19896c02df7d8105c006d5ecb648b73894d24c26c125b621
+first deferred [] complete half hits []
+raw opposite-block mass and product test passes for (53, 59) using 243 actual primes
+raw opposite-block mass and product test passes for (101, 107, 127, 151) using 244 actual primes
+The argument limit selects complete core intervals; s is unbounded.

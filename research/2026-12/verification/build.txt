@@ -1,0 +1,169 @@
+archive lean-source.tar.gz SHA256 e150aba793d84cb0e50867d8fc1bd8978c17f760e7e7ae7f238b16ffdc5fd485
+working directory <project> external packages <dependency-cache>
+command ['lake', 'build']
+✔ [1/94] Built Erdos307.TailAudit.Grid (391ms)
+✔ [1121/1127] Built Erdos307.TailAudit.Blocks (423ms)
+✔ [1122/1127] Built Erdos307.TailAudit.SieveTables (1.7s)
+✔ [1124/1127] Built Erdos307.TailAudit.PrimeGrid (1.1s)
+✔ [1125/1127] Built Erdos307.TailAudit.CRT (1.1s)
+✔ [1126/1160] Built Erdos307.TailAudit.SieveGrid (1.1s)
+✔ [8480/8484] Built Erdos307.Rigidity (3.5s)
+✔ [8481/8485] Built Erdos307.Barrier (3.4s)
+✔ [8482/8485] Built Erdos307.Extremal (3.6s)
+✔ [8483/8486] Built Erdos307.Capstone (4.6s)
+✔ [8484/8489] Built Erdos307.Numeral (62s)
+✔ [8485/8489] Built Erdos307.Closed (3.9s)
+✔ [8486/8489] Built Erdos307.NonSquare (2.1s)
+⚠ [8487/8491] Built Erdos307.Sixty (134s)
+warning: Erdos307/Sixty.lean:254:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos307/Sixty.lean:548:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos307/Sixty.lean:687:12: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos307/Sixty.lean:687:12: 'simp' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [8488/8495] Built Erdos307.Frame (3.0s)
+⚠ [8489/8495] Built Erdos307.RhoBarrier (2.0s)
+warning: Erdos307/RhoBarrier.lean:28:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [8490/8495] Built Erdos307.Injective (2.8s)
+✔ [8491/8495] Built Erdos307.Pythagorean (3.0s)
+✔ [8492/8495] Built Erdos307.PairForm (3.7s)
+✔ [8493/8497] Built Erdos307.Lvl60Factor (7.1s)
+✔ [8494/8497] Built Erdos307.TailAudit.Family (3.3s)
+ℹ [8495/8503] Built Next61Opp.Symbol (5.0s)
+info: Next61Opp/Symbol.lean:86:0: 'Erdos307.Next61.Opposite.square_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Next61Opp/Symbol.lean:87:0: 'Erdos307.Next61.Opposite.no_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8496/8503] Built Next61Opp.TwoTail (5.0s)
+info: Next61Opp/TwoTail.lean:82:0: 'Erdos307.Next61.TwoTail.norm_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Next61Opp/TwoTail.lean:83:0: 'Erdos307.Next61.TwoTail.original_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8498/8551] Built Erdos307.Certificate (1.4s)
+✔ [8499/8551] Built Erdos307.JacobiAlg (1.7s)
+✔ [8500/8551] Built Erdos307.TailAudit.ECModuleChecks (3.0s)
+ℹ [8501/8551] Built Frame5.DoubleHalf (3.2s)
+info: Frame5/DoubleHalf.lean:50:0: 'Erdos307.DoubleHalf.prime_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8502/8551] Built Frame5.HalfNecessary (8.0s)
+info: Frame5/HalfNecessary.lean:76:0: 'Erdos307.DoubleHalf.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8503/8551] Built Next61Opp.Scenario283 (13s)
+info: Next61Opp/Scenario283.lean:71:0: 'Erdos307.Next61.Scenario283.tail_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8504/8551] Built Erdos307.TailAudit.ECFastData (1.2s)
+info: Erdos307/TailAudit/ECFastData.lean:49:0: 'TailCertificate.ECFastData.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8505/8551] Built Frame5.HalfIff (3.3s)
+info: Frame5/HalfIff.lean:56:0: 'Erdos307.DoubleHalf.prime_tables_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8506/8551] Built Next61Opp.TailResidues (11s)
+info: Next61Opp/TailResidues.lean:101:0: 'Erdos307.Next61.Frame283.avoid_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8507/8551] Built Frame5.P183ab4c006c39920 (1.0s)
+info: Frame5/P183ab4c006c39920.lean:242:0: 'TailCertificate.WF533422211748790712733126657616150903990717322036363326447233363280474117791970320455224042280254841224829215926182629.prime_533422211748790712733126657616150903990717322036363326447233363280474117791970320455224042280254841224829215926182629' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8508/8551] Built Frame5.P6a994942ce2eed40 (2.9s)
+info: Frame5/P6a994942ce2eed40.lean:370:0: 'TailCertificate.WF385255590296559505139396046456606332488072479997335440565190072316894993561893959108556519279441058659539647977657.prime_385255590296559505139396046456606332488072479997335440565190072316894993561893959108556519279441058659539647977657' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8509/8551] Built Frame5.Pdf033836b6b16c8d (1.9s)
+info: Frame5/Pdf033836b6b16c8d.lean:219:0: 'TailCertificate.WF870746488338739690992025096457117683076719971167287945196479776871826775830402822320292525551386018063173.prime_870746488338739690992025096457117683076719971167287945196479776871826775830402822320292525551386018063173' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8510/8551] Built Frame5.P1a1f1387fe970953 (1.0s)
+info: Frame5/P1a1f1387fe970953.lean:34:0: 'TailCertificate.WF651101239.prime_651101239' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8511/8551] Built Frame5.Pab16ce326c754df4 (944ms)
+info: Frame5/Pab16ce326c754df4.lean:22:0: 'TailCertificate.WF827.prime_827' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8512/8551] Built Frame5.P78fe65a68a7dc133 (2.4s)
+info: Frame5/P78fe65a68a7dc133.lean:289:0: 'TailCertificate.WF49953000841093818962412216138955948629131500804230820430405978167941070746451802246928792732375837755733169.prime_49953000841093818962412216138955948629131500804230820430405978167941070746451802246928792732375837755733169' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8513/8551] Built Frame5.P56937aa5a635fe21 (977ms)
+info: Frame5/P56937aa5a635fe21.lean:22:0: 'TailCertificate.WF4733.prime_4733' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8514/8551] Built Frame5.P38c02f46b5785559 (979ms)
+info: Frame5/P38c02f46b5785559.lean:22:0: 'TailCertificate.WF1433.prime_1433' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8515/8551] Built Frame5.P47dc54703531fd3c (1.2s)
+info: Frame5/P47dc54703531fd3c.lean:88:0: 'TailCertificate.WF2937005164118466905836442742091515922726364128181712742210295473126476240031542017208820681465398839.prime_2937005164118466905836442742091515922726364128181712742210295473126476240031542017208820681465398839' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8516/8551] Built Frame5.P939ca1002cc35feb (1.0s)
+info: Frame5/P939ca1002cc35feb.lean:36:0: 'TailCertificate.WF20493019.prime_20493019' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8517/8551] Built Frame5.P2a41a7cbfb5f353a (1.1s)
+info: Frame5/P2a41a7cbfb5f353a.lean:36:0: 'TailCertificate.WF4396813.prime_4396813' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8518/8551] Built Frame5.P9775ff65c5600b8f (2.5s)
+info: Frame5/P9775ff65c5600b8f.lean:318:0: 'TailCertificate.WF237740886009488257090730374469354484438024241410484916325149662095659039077478495250576486087770231700453207159029.prime_237740886009488257090730374469354484438024241410484916325149662095659039077478495250576486087770231700453207159029' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8519/8551] Built Frame5.P9f4443cb018caf30 (3.4s)
+info: Frame5/P9f4443cb018caf30.lean:399:0: 'TailCertificate.WF41546874762807395943241465954950120682876322246463542820228604667474686220369150517379432421307972195706160191.prime_41546874762807395943241465954950120682876322246463542820228604667474686220369150517379432421307972195706160191' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8520/8551] Built Frame5.P1dde21d9dfbe48a3 (1.6s)
+info: Frame5/P1dde21d9dfbe48a3.lean:22:0: 'TailCertificate.WF5683.prime_5683' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8521/8551] Built Frame5.Pbba781ac9fb1dac7 (4.6s)
+info: Frame5/Pbba781ac9fb1dac7.lean:347:0: 'TailCertificate.WF9845565523373330715635043111423424408404520055714187543703324514731682232749916921799530034310277387806981437.prime_9845565523373330715635043111423424408404520055714187543703324514731682232749916921799530034310277387806981437' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8522/8551] Built Frame5.Pb7ccca6c9d523e06 (1.4s)
+info: Frame5/Pb7ccca6c9d523e06.lean:22:0: 'TailCertificate.WF13163.prime_13163' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8523/8551] Built Frame5.P262fbc155dc2e685 (1.5s)
+info: Frame5/P262fbc155dc2e685.lean:22:0: 'TailCertificate.WF1747.prime_1747' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8524/8551] Built Frame5.P0a505c856fc5704b (2.1s)
+info: Frame5/P0a505c856fc5704b.lean:136:0: 'TailCertificate.WF213290935022680867911393522758760255479452710152995879158292135539653079770669302345938911525614846016626725255389.prime_213290935022680867911393522758760255479452710152995879158292135539653079770669302345938911525614846016626725255389' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8525/8551] Built Frame5.P65a3477912ec15e2 (5.3s)
+info: Frame5/P65a3477912ec15e2.lean:456:0: 'TailCertificate.WF209215943191546303048170714140327883986357454943414372963815881113652086552867770195165982431922281735988978271449.prime_209215943191546303048170714140327883986357454943414372963815881113652086552867770195165982431922281735988978271449' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8526/8551] Built Frame5.Pae1adcdeda27fca8 (3.7s)
+info: Frame5/Pae1adcdeda27fca8.lean:272:0: 'TailCertificate.WF505515790020568203672376589226835848819553376544946720860674987441534636816638004077784717792969448986377709.prime_505515790020568203672376589226835848819553376544946720860674987441534636816638004077784717792969448986377709' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8527/8551] Built Frame5.P0110196540fded2c (1.6s)
+info: Frame5/P0110196540fded2c.lean:22:0: 'TailCertificate.WF373561.prime_373561' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8528/8551] Built Frame5.P4ece5d114bd725e2 (1.8s)
+info: Frame5/P4ece5d114bd725e2.lean:60:0: 'TailCertificate.WF487933595522731419612554284932916736678203630317041.prime_487933595522731419612554284932916736678203630317041' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8529/8551] Built Frame5.P38d326a95107348a (1.7s)
+info: Frame5/P38d326a95107348a.lean:34:0: 'TailCertificate.WF3355161821256644592331627667.prime_3355161821256644592331627667' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [8530/8551] Built Frame5.Pbc1182a705bf05a0 (1.7s)
+info: Frame5/Pbc1182a705bf05a0.lean:44:0: 'TailCertificate.WF15752568519517.prime_15752568519517' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8531/8551] Built Frame5.P0c335e7a25a43a03 (1.5s)
+info: Frame5/P0c335e7a25a43a03.lean:36:0: 'TailCertificate.WF12676694772767.prime_12676694772767' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8532/8551] Built Frame5.P2a1b79c0e5ebb7bd (1.5s)
+info: Frame5/P2a1b79c0e5ebb7bd.lean:22:0: 'TailCertificate.WF90709.prime_90709' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8533/8551] Built Frame5.Pa818957b3a1f9857 (1.5s)
+info: Frame5/Pa818957b3a1f9857.lean:22:0: 'TailCertificate.WF4973.prime_4973' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8534/8551] Built Frame5.Pb6bc077d6675a7c8 (1.5s)
+info: Frame5/Pb6bc077d6675a7c8.lean:22:0: 'TailCertificate.WF757.prime_757' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8535/8551] Built Frame5.Core (7.4s)
+✔ [8536/8551] Built Frame5.Row1487 (3.0s)
+✔ [8537/8551] Built Frame5.Row1451 (4.7s)
+✔ [8538/8551] Built Frame5.Row1307 (3.6s)
+✔ [8539/8551] Built Frame5.Row1223 (3.3s)
+✔ [8540/8551] Built Frame5.Row859 (4.7s)
+✔ [8541/8551] Built Frame5.Row727 (4.6s)
+✔ [8542/8551] Built Frame5.Row719 (4.5s)
+✔ [8543/8551] Built Frame5.Row631 (4.5s)
+✔ [8544/8551] Built Frame5.Row607 (4.7s)
+✔ [8545/8551] Built Frame5.Row587 (4.7s)
+✔ [8546/8551] Built Frame5.Row487 (3.8s)
+✔ [8547/8551] Built Frame5.Row311 (5.7s)
+✔ [8548/8551] Built Frame5.Negatives (7.4s)
+✔ [8549/8551] Built Frame5.Region (925s)
+✔ [8550/8551] Built Frame5 (8.8s)
+Build completed successfully (8551 jobs).
+elapsed=1376.66 peak_kib=29789716
+exit 0 elapsed 1376.73

@@ -1,0 +1,5 @@
+Independent review source sha256 7bf6a3cbd7505e145c31673864fb56b0b1835f47995d41d117ba93f79af77668
+'independent_frame_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'independent_double_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=3.48 peak_kib=6702740
+exit 0

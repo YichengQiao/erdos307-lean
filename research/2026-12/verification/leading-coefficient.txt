@@ -1,0 +1,5 @@
+Project <project> original source Leading.lean SHA256 37d2e2e413b7e38ce688c1a4698830efe03d9eea3d9aa82415ef68255c635202
+'Erdos307.Paired.leading_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.Paired.affine_cross_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=599.01 peak_kib=6632748
+exit 0

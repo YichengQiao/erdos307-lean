@@ -1,0 +1,5 @@
+synthetic positive integer data {'branch': 'regular', 'm': 3, 'q': 134443, 'x': 7, 'z': 11, 'y': 1210003, 'd': 57619, 'a': 30181, 'e': 36667, 'b': 45555, 'roots': [134443]}
+synthetic positive integer data {'branch': 'regular', 'm': 11, 'q': 390491, 'x': 9, 'z': 25, 'y': 47249651, 'd': 477269, 'a': 380849, 'e': 171817, 'b': 180563, 'roots': [390491]}
+synthetic positive integer data {'branch': 'biased', 'm': 3, 'q': 134443, 'x': 7, 'z': 11, 'y': 1210003, 'd': 57619, 'a': 87800, 'e': 36667, 'b': 8888, 'roots': [134443]}
+synthetic positive integer data {'branch': 'biased', 'm': 11, 'q': 390491, 'x': 9, 'z': 25, 'y': 47249651, 'd': 477269, 'a': 858118, 'e': 171817, 'b': 8746, 'roots': [390491]}
+cleared equation comparisons 64800 true 0 zero-denominator tuples 247 separate explicit positive controls 4

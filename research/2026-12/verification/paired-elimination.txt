@@ -1,0 +1,5 @@
+Project <project> original source PairedElim.lean SHA256 7400621debdb112f849f2a80dd631b852a87c81327e5ca6b502b9a5b215e2700
+'Erdos307.Paired.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos307.Paired.biased' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=13.28 peak_kib=3512404
+exit 0
